@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEDICA — Equipos de Precisión</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+
+<!-- ✅ Así se conecta el CSS externo -->
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<nav>
+  <div class="logo">MED<span>·</span>ICA</div>
+  <ul>
+    <li><a href="#productos">Productos</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-line"></div>
+  <div class="hero-number">M</div>
+  <div class="hero-scroll"><div class="scroll-line"></div>Desplazar</div>
+  <div class="hero-counter">01 / Inicio</div>
+  <h1 class="hero-title">Precisión<br><em>médica</em><br>sin igual.</h1>
+  <div class="hero-sub">
+    <p class="hero-desc">Equipamiento hospitalario y dispositivos de diagnóstico de última generación. Certificados internacionalmente. Confiados por más de 800 instituciones de salud.</p>
+    <a href="#productos" class="hero-cta"><span class="arrow-icon"></span>Ver catálogo</a>
+  </div>
+</section>
+
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span>Diagnóstico avanzado</span><span class="dot">—</span>
+    <span>Certificación ISO 13485</span><span class="dot">—</span>
+    <span>Equipamiento quirúrgico</span><span class="dot">—</span>
+    <span>Monitoreo crítico</span><span class="dot">—</span>
+    <span>Soporte 24/7</span><span class="dot">—</span>
+    <span>Distribución nacional</span><span class="dot">—</span>
+    <span>Diagnóstico avanzado</span><span class="dot">—</span>
+    <span>Certificación ISO 13485</span><span class="dot">—</span>
+    <span>Equipamiento quirúrgico</span><span class="dot">—</span>
+    <span>Monitoreo crítico</span><span class="dot">—</span>
+    <span>Soporte 24/7</span><span class="dot">—</span>
+    <span>Distribución nacional</span><span class="dot">—</span>
+  </div>
+</div>
+
+<section class="section" id="productos">
+  <div class="reveal">
+    <div class="section-label">Catálogo selectivo</div>
+    <h2 class="section-title">Tecnología que<br>salva vidas.</h2>
+  </div>
+  <div class="products-grid">
+    <div class="product-card reveal">
+      <span class="product-number">01</span>
+      <svg class="product-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1">
+        <circle cx="24" cy="24" r="18" stroke="rgba(200,169,106,0.6)"/>
+        <path d="M24 14v10l6 4" stroke="rgba(200,169,106,0.8)" stroke-linecap="round"/>
+        <circle cx="24" cy="24" r="2" fill="rgba(200,169,106,0.6)"/>
+      </svg>
+      <h3 class="product-name">Monitor de<br>Signos Vitales</h3>
+      <p class="product-desc">Pantalla de alta resolución. Medición continua de ECG, SpO₂, temperatura y presión arterial no invasiva con alertas inteligentes.</p>
+      <div class="product-spec"><span class="spec-key">Categoría</span><span class="spec-val">UCI / Hospitalario</span></div>
+      <div class="product-spec"><span class="spec-key">Certificación</span><span class="spec-val">FDA · CE · ISO</span></div>
+      <a href="#contacto" class="product-link">Solicitar info <span class="arrow-icon" style="width:20px"></span></a>
+    </div>
+    <div class="product-card reveal" style="transition-delay: 0.15s">
+      <span class="product-number">02</span>
+      <svg class="product-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1">
+        <rect x="8" y="12" width="32" height="24" rx="2" stroke="rgba(200,169,106,0.6)"/>
+        <path d="M16 24h4l3-6 4 12 3-6h2" stroke="rgba(200,169,106,0.8)" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <h3 class="product-name">Sistema de<br>Electrocardiografía</h3>
+      <p class="product-desc">ECG de 12 derivaciones con interpretación asistida por IA. Transmisión inalámbrica a HIS/EMR. Memoria interna de 1000 estudios.</p>
+      <div class="product-spec"><span class="spec-key">Derivaciones</span><span class="spec-val">12 canales simultáneos</span></div>
+      <div class="product-spec"><span class="spec-key">Conectividad</span><span class="spec-val">WiFi · Bluetooth · HL7</span></div>
+      <a href="#contacto" class="product-link">Solicitar info <span class="arrow-icon" style="width:20px"></span></a>
+    </div>
+    <div class="product-card reveal" style="transition-delay: 0.3s">
+      <span class="product-number">03</span>
+      <svg class="product-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1">
+        <path d="M12 36V18l12-6 12 6v18" stroke="rgba(200,169,106,0.6)" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="19" y="24" width="10" height="12" stroke="rgba(200,169,106,0.8)"/>
+        <path d="M12 36h24" stroke="rgba(200,169,106,0.6)" stroke-linecap="round"/>
+      </svg>
+      <h3 class="product-name">Ventilador<br>Mecánico UCI</h3>
+      <p class="product-desc">Soporte ventilatorio completo para adultos, pediátrico y neonatal. Múltiples modos: VCV, PCV, SIMV, CPAP. Turbina de alto rendimiento.</p>
+      <div class="product-spec"><span class="spec-key">Modos</span><span class="spec-val">15 modos ventilatorios</span></div>
+      <div class="product-spec"><span class="spec-key">Batería</span><span class="spec-val">4 horas autonomía</span></div>
+      <a href="#contacto" class="product-link">Solicitar info <span class="arrow-icon" style="width:20px"></span></a>
+    </div>
+    <div class="product-card reveal" style="transition-delay: 0.1s">
+      <span class="product-number">04</span>
+      <svg class="product-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1">
+        <circle cx="20" cy="20" r="10" stroke="rgba(200,169,106,0.6)"/>
+        <path d="M28 28l10 10" stroke="rgba(200,169,106,0.8)" stroke-linecap="round" stroke-width="2"/>
+        <path d="M16 20h8M20 16v8" stroke="rgba(200,169,106,0.7)" stroke-linecap="round"/>
+      </svg>
+      <h3 class="product-name">Ecógrafo<br>Portátil 4D</h3>
+      <p class="product-desc">Imagen de alta resolución en tiempo real. Sondas intercambiables para múltiples especialidades. Pantalla táctil de 15 pulgadas.</p>
+      <div class="product-spec"><span class="spec-key">Imagen</span><span class="spec-val">2D · 3D · 4D · Doppler</span></div>
+      <div class="product-spec"><span class="spec-key">Peso</span><span class="spec-val">7.2 kg portátil</span></div>
+      <a href="#contacto" class="product-link">Solicitar info <span class="arrow-icon" style="width:20px"></span></a>
+    </div>
+    <div class="product-card reveal" style="transition-delay: 0.25s">
+      <span class="product-number">05</span>
+      <svg class="product-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1">
+        <path d="M24 8C15.2 8 8 15.2 8 24s7.2 16 16 16 16-7.2 16-16" stroke="rgba(200,169,106,0.6)"/>
+        <path d="M32 8l8 0 0 8" stroke="rgba(200,169,106,0.8)" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M40 8L24 24" stroke="rgba(200,169,106,0.7)" stroke-linecap="round"/>
+      </svg>
+      <h3 class="product-name">Bomba de<br>Infusión IV</h3>
+      <p class="product-desc">Control de caudal de alta precisión. Librería de fármacos integrada con alertas de dosis. Sistema anti-bolus y detector de oclusión.</p>
+      <div class="product-spec"><span class="spec-key">Precisión</span><span class="spec-val">±2% caudal</span></div>
+      <div class="product-spec"><span class="spec-key">Rango</span><span class="spec-val">0.1 – 1200 mL/h</span></div>
+      <a href="#contacto" class="product-link">Solicitar info <span class="arrow-icon" style="width:20px"></span></a>
+    </div>
+    <div class="product-card reveal" style="transition-delay: 0.4s">
+      <span class="product-number">06</span>
+      <svg class="product-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1">
+        <rect x="14" y="8" width="20" height="32" rx="3" stroke="rgba(200,169,106,0.6)"/>
+        <circle cx="24" cy="30" r="4" stroke="rgba(200,169,106,0.8)"/>
+        <path d="M20 15h8" stroke="rgba(200,169,106,0.7)" stroke-linecap="round"/>
+        <path d="M22 19h4" stroke="rgba(200,169,106,0.5)" stroke-linecap="round"/>
+      </svg>
+      <h3 class="product-name">Desfibrilador<br>DEA Automático</h3>
+      <p class="product-desc">Análisis automático del ritmo cardíaco con instrucciones de voz. Diseñado para uso en primeros auxilios. IP55, resistente a impactos.</p>
+      <div class="product-spec"><span class="spec-key">Energía</span><span class="spec-val">150J bifásico</span></div>
+      <div class="product-spec"><span class="spec-key">Autonomía</span><span class="spec-val">200 descargas</span></div>
+      <a href="#contacto" class="product-link">Solicitar info <span class="arrow-icon" style="width:20px"></span></a>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="stat-item reveal"><span class="stat-num">800<span>+</span></span><span class="stat-label">Instituciones confían en nosotros</span></div>
+  <div class="stat-item reveal" style="transition-delay: 0.1s"><span class="stat-num">98<span>%</span></span><span class="stat-label">Tasa de satisfacción del cliente</span></div>
+  <div class="stat-item reveal" style="transition-delay: 0.2s"><span class="stat-num">24<span>h</span></span><span class="stat-label">Soporte técnico especializado</span></div>
+  <div class="stat-item reveal" style="transition-delay: 0.3s"><span class="stat-num">15<span>+</span></span><span class="stat-label">Años de experiencia en el sector</span></div>
+</div>
+
+<div class="feature-row" id="nosotros">
+  <div class="feature-visual reveal">
+    <div class="circle-outer"><div class="circle-dot"></div></div>
+    <div class="circle-inner"></div>
+    <div class="circle-center">Certificado<br>Internacionalmente<small>ISO · FDA · CE · INVIMA</small></div>
+  </div>
+  <div class="feature-list reveal" style="transition-delay: 0.2s">
+    <div>
+      <div class="section-label">Por qué MEDICA</div>
+      <h2 class="section-title" style="margin-bottom: 2.5rem">Excelencia en<br>cada detalle.</h2>
+    </div>
+    <div class="feature-item"><div class="fi-title">Certificaciones internacionales</div><p class="fi-desc">Todos nuestros equipos cuentan con homologaciones FDA (EE.UU.), CE (Europa) e ISO 13485, garantizando estándares de seguridad de nivel mundial.</p></div>
+    <div class="feature-item"><div class="fi-title">Garantía extendida</div><p class="fi-desc">3 años de garantía completa con mantenimiento preventivo incluido. Repuestos originales disponibles en menos de 48 horas en todo el país.</p></div>
+    <div class="feature-item"><div class="fi-title">Instalación y capacitación</div><p class="fi-desc">Nuestro equipo técnico realiza la instalación, configuración y capacitación del personal sin costo adicional en cualquier punto del territorio.</p></div>
+    <div class="feature-item"><div class="fi-title">Financiamiento flexible</div><p class="fi-desc">Planes de leasing y financiamiento adaptados a hospitales públicos, clínicas privadas y centros de atención primaria con tasas preferenciales.</p></div>
+  </div>
+</div>
+
+<section class="cta-section" id="contacto">
+  <div class="cta-bg-text">MEDICA</div>
+  <span class="cta-tag reveal">Comience hoy</span>
+  <h2 class="cta-title reveal">Su institución merece<br>el mejor equipamiento.</h2>
+  <a href="mailto:ventas@medica.com" class="cta-btn reveal"><span class="arrow-icon"></span>Solicitar cotización</a>
+  <p style="margin-top: 2rem; font-size: 0.6rem; letter-spacing: 0.15em; color: var(--gray);" class="reveal">ventas@medica.com &nbsp;·&nbsp; +51 1 234 5678 &nbsp;·&nbsp; Lun–Vie 8:00–18:00</p>
+</section>
+
+<footer>
+  <div class="footer-logo">MED<span>·</span>ICA</div>
+  <span class="footer-copy">© 2025 MEDICA S.A.C. — Todos los derechos reservados.</span>
+  <ul class="footer-links">
+    <li><a href="#">Privacidad</a></li>
+    <li><a href="#">Términos</a></li>
+    <li><a href="#">Certificaciones</a></li>
+  </ul>
+</footer>
+
+<!-- ✅ Así se conecta el JS externo — siempre al final del body -->
+<script src="script.js"></script>
+</body>
+</html>
